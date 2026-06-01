@@ -1,0 +1,22 @@
+# Nmap 7.99 scan initiated Sun May 31 18:53:03 2026 as: /usr/lib/nmap/nmap -sT -sV -sC -p 8443 -O -oN nmap-port-8443-scan.txt 10.129.8.118
+Nmap scan report for 10.129.8.118
+Host is up (0.10s latency).
+
+PORT     STATE SERVICE         VERSION
+8443/tcp open  ssl/nagios-nsca Nagios NSCA
+| http-title: UniFi Network
+|_Requested resource was /manage/account/login?redirect=%2Fmanage
+| ssl-cert: Subject: commonName=UniFi/organizationName=Ubiquiti Inc./stateOrProvinceName=New York/countryName=US
+| Subject Alternative Name: DNS:UniFi
+| Not valid before: 2021-12-30T21:37:24
+|_Not valid after:  2024-04-03T21:37:24
+|_ssl-date: TLS randomness does not represent time
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running: Linux 4.X|5.X
+OS CPE: cpe:/o:linux:linux_kernel:4 cpe:/o:linux:linux_kernel:5
+OS details: Linux 4.15 - 5.19, Linux 5.0 - 5.14
+Network Distance: 2 hops
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun May 31 18:53:25 2026 -- 1 IP address (1 host up) scanned in 21.65 seconds
